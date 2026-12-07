@@ -1,6 +1,6 @@
-/* Agency Financial OS: shared playbook stylesheet (v2 look).
+/* Agency Finance System: shared playbook stylesheet (v2 look).
    Single source for os.wegotyourbooks.org (sites/wgyb-os/ds/os.css) and the 11 generated pages
-   (sites/wgyb/agency-financial-os/os.css). Tokens only: every color, font and size comes from
+   (sites/wgyb/agency-finance-system/os.css). Tokens only: every color, font and size comes from
    /ds/tokens.css. Requires /ds/tokens.css, /ds/components.css and /ds/v2.css loaded first.
    No text-transform, no generated words, nothing under 16px. */
 
