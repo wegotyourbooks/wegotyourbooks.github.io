@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XY4LH21S9G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XY4LH21S9G');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agency Pricing Models: Retainer, Project and Value-Based</title>
+<meta name="description" content="Agency pricing models compared: retainer, project, value-based and hourly, with the margin math to set a price from cost. Worked example at $135 an hour.">
+<link rel="canonical" href="https://wegotyourbooks.org/agency-pricing/">
+<link rel="icon" type="image/png" href="/logo.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="We Got Your Books">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://wegotyourbooks.org/agency-pricing/">
+<meta property="og:title" content="Agency Pricing Models: Retainer, Project and Value-Based">
+<meta property="og:description" content="Agency pricing models compared: retainer, project, value-based and hourly, with the margin math to set a price from cost. Worked example at $135 an hour.">
+<meta property="og:image" content="https://wegotyourbooks.org/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agency Pricing Models: Retainer, Project and Value-Based">
+<meta name="twitter:description" content="Agency pricing models compared: retainer, project, value-based and hourly, with the margin math to set a price from cost. Worked example at $135 an hour.">
+<meta name="twitter:image" content="https://wegotyourbooks.org/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ds/tokens.css?v=3af978792a">
+<link rel="stylesheet" href="/ds/components.css?v=e032a02945">
+<link rel="stylesheet" href="/ds/v2.css?v=0bae53d89b">
+<link rel="stylesheet" href="/ds/chrome.css?v=8877c543b5">
+<link rel="stylesheet" href="/ds/v3.css?v=160a948618">
+<link rel="stylesheet" href="/ds/pages-v3.css?v=7dff4f00eb">
+<script src="/ds/book.js?v=8c6389b87b" defer></script>
+<script src="/ds/v2.js?v=c450318967" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Agency pricing models, and the margin math behind each one",
+  "description": "Agency pricing models compared: retainer, project, value-based and hourly, with the margin math to set a price from cost. Worked example at $135 an hour.",
+  "url": "https://wegotyourbooks.org/agency-pricing/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://wegotyourbooks.org/agency-pricing/"
+  },
+  "image": "https://wegotyourbooks.org/og-image.png",
+  "about": {
+    "@type": "Thing",
+    "name": "Agency pricing"
+  },
+  "author": {
+    "@id": "https://wegotyourbooks.org/#logan-smith"
+  },
+  "publisher": {
+    "@id": "https://wegotyourbooks.org/#organization"
+  },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "inLanguage": "en-US"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://wegotyourbooks.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Agency pricing"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best pricing model for a marketing agency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For ongoing work, a retainer with a written scope is usually the best fit, because it gives you steady monthly cash and a clear line for extra work. Project pricing suits work with a clear end, and value-based pricing suits specialists who can prove the result."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you price an agency retainer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Estimate the monthly hours, multiply by your delivery cost per hour, and divide by one minus your target delivery margin. Then write the scope as outputs and hours, decide what happens to unused hours, and bill at the start of the month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What margin should an agency price for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A common industry target is a delivery margin of 50% or more of agency gross income. That leaves room for overhead and an operating profit of 15% to 20% at $600K to $1.2M in revenue, on our benchmarks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should agencies charge hourly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hourly protects your margin but caps your growth, because revenue only rises with hours or the rate. It works well for open-ended or early work. Most agencies move steady clients onto retainers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should an agency raise its prices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Review prices at least once a year, and whenever salaries rise, the team is fully booked, or delivery margin slips below target. Apply new prices to new clients first and to existing clients at renewal."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body class="v3">
+<nav class="site-header" aria-label="Main">
+  <div class="bar">
+    <a href="/" class="nav-logo"><span class="logo-art nav-logo-img" role="img" aria-label="We Got Your Books"></span></a>
+    <ul class="nav-links">
+      <li><a href="/agencyos/">Agency Finance System</a></li>
+      <li><a href="/#how">How it works</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+    </ul>
+    <a href="https://calendly.com/team-a9m/30min" target="_blank" class="btn nav-btn" data-book>Book a call</a>
+  </div>
+</nav>
+
+<main id="main">
+<section class="page-hero section ground-warm">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="crumb-sep" aria-hidden="true">/</span><span aria-current="page">Agency pricing</span></nav>
+    <h1>Agency pricing models, and the margin math behind each one</h1>
+    <p class="lede">Retainer, project, value-based or hourly. How each model works, which agencies it fits, what it does to cash flow, and how to set a price from your costs instead of from a competitor's rate card.</p>
+    <ul class="proof-line"><li><b>4</b> pricing models</li><li><b>Price</b> set from cost</li><li><b>Margin</b> checked before you quote</li></ul>
+  </div>
+</section>
+
+<section class="section ground-white">
+  <div class="container">
+    <div class="short reveal">
+      <p class="short-t">The short version</p>
+      <ul class="ruled-list">
+        <li><strong>Every agency pricing model is a bet on scope.</strong> Hourly puts the risk on the client, a fixed project puts it on you, and a retainer splits it month by month.</li>
+        <li><strong>Price from cost, then check the market.</strong> Work out what an hour of delivery costs you, add the margin you need, and only then compare.</li>
+        <li><strong>Retainers are the steadiest for cash,</strong> as long as the scope is written down and unused hours don't pile up.</li>
+        <li><strong>The test of a price is the margin it leaves.</strong> If a quote can't reach your profit target at a normal level of scope creep, it's the wrong quote.</li>
+      </ul>
+    </div>
+    <div class="ask">
+      <div class="ask-text"><p class="ask-t">Do your prices hold up?</p>
+      <p class="ask-s">Bring last month's P&amp;L. We'll show you which clients are paying for your margin and which are eating it.</p></div>
+      <div class="ask-act"><a href="https://calendly.com/team-a9m/30min" target="_blank" rel="noopener" class="btn" data-book>Book a call</a>
+      <a class="text-link" href="/agencyos/">Or take the free playbook first</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section ground-cool">
+  <div class="container">
+    <h2 class="reveal">The four agency pricing models</h2>
+    <p>Most agencies use two or three of these at once. That's fine. The problem starts when the books can't tell you which clients are on which model, or what margin each one is producing.</p>
+    <div class="table-wrap reveal">
+    <table class="ruled-table">
+      <thead><tr><th scope="col">Model</th><th scope="col">How it works</th><th scope="col">Fits</th><th scope="col">Cash flow</th><th scope="col">Who carries scope risk</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Model">Hourly</td><td data-label="How it works">Bill for the hours logged, at a set rate</td><td data-label="Fits">Open-ended work, early relationships, consulting</td><td data-label="Cash flow">Lumpy; tracks how busy you were last month</td><td data-label="Who carries scope risk">The client</td></tr>
+        <tr><td data-label="Model">Project</td><td data-label="How it works">One fee for a defined deliverable, often billed in stages</td><td data-label="Fits">Websites, brand work, campaigns with a clear end</td><td data-label="Cash flow">Comes in chunks; a deposit up front helps</td><td data-label="Who carries scope risk">You</td></tr>
+        <tr><td data-label="Model">Retainer</td><td data-label="How it works">A fixed monthly fee for a defined scope of ongoing work</td><td data-label="Fits">Social, SEO, paid media, content, account management</td><td data-label="Cash flow">The steadiest; billed ahead each month</td><td data-label="Who carries scope risk">Shared, if the scope is written</td></tr>
+        <tr><td data-label="Model">Value-based</td><td data-label="How it works">A fee tied to the outcome's worth to the client, not your hours</td><td data-label="Fits">Specialists with a measurable result and proof they can deliver it</td><td data-label="Cash flow">Depends on how it's structured; often a fee plus milestones</td><td data-label="Who carries scope risk">You, but the price has room for it</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>A note on hourly: it's the safest model for your margin and the hardest to grow. Your revenue can only rise by working more hours or raising the rate, and clients start reading invoices line by line. Most agencies move hourly clients onto retainers once the work settles into a pattern.</p>
+  </div>
+</section>
+
+<section class="section ground-white">
+  <div class="container">
+    <h2 class="reveal">Set the price from your costs first</h2>
+    <p>A competitor's rate card tells you what the market will tolerate. It doesn't tell you whether you'll make money at that price, because you don't know their costs. Start from yours.</p>
+    <ol class="numsteps reveal">
+      <li><span class="step-n">1</span><div><p class="step-t">Load the cost of the person doing the work</p><p class="step-d">Salary plus payroll taxes, benefits and their share of software. For a contractor, it's their rate.</p></div></li>
+      <li><span class="step-n">2</span><div><p class="step-t">Divide by billable hours, not paid hours</p><p class="step-d">A year has 2,080 paid hours, and only part of them land on client work. Use that share.</p></div></li>
+      <li><span class="step-n">3</span><div><p class="step-t">Add the delivery margin you need</p><p class="step-d">The margin left after delivery cost has to cover your overhead and your profit target.</p></div></li>
+      <li><span class="step-n">4</span><div><p class="step-t">Then compare with the market</p><p class="step-d">If your number is well above what clients pay, the fix is usually cost or scope, not a discount.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section ground-cool">
+  <div class="container">
+    <h2 class="reveal">Worked example: pricing an hour of design work</h2>
+    <p>The salary and overhead load below are example inputs, not benchmarks. Swap in your own. The utilization figure and the delivery margin target are published industry figures, cited under Sources.</p>
+    <div class="list-block reveal"><ul class="ruled-list">
+      <li>Example salary for a designer: $80,000 a year</li>
+      <li>Loaded cost, adding 25% for payroll taxes, benefits and tools (an example load): $80,000 × 1.25 = $100,000</li>
+      <li>Billable hours at a 72% utilization target for production teams: 2,080 × 72% = 1,498, call it 1,500</li>
+      <li>Delivery cost per billable hour: $100,000 ÷ 1,500 = $66.67</li>
+      <li>Price at a 50% delivery margin: $66.67 ÷ (1 − 0.50) = $133.33, call it $135 an hour</li>
+      <li>A 40-hour monthly retainer at that rate: 40 × $135 = $5,400 a month</li>
+    </ul></div>
+    <p>Now test it. If that client's work actually takes 50 hours a month, the same $5,400 covers 50 × $66.67 = $3,333 of delivery cost, and the margin drops from 50% to ($5,400 − $3,333) ÷ $5,400 = 38%. Ten hours of unbilled scope took twelve points of margin. That's why the scope section of a retainer matters as much as the fee.</p>
+    <p>What a 50% delivery margin has to pay for is everything else: account management, sales, admin, software and rent, and then profit. Our <a href="/agency-finance-system/profit-benchmarks/">profit margin benchmarks</a> put operating profit at 15% to 20% for an agency at $600K to $1.2M in revenue. If overhead takes more than the gap between your delivery margin and that target, the price is too low. The <a href="/agency-gross-margin/">agency gross margin</a> page shows how to measure that gap.</p>
+  </div>
+</section>
+
+<section class="section ground-white">
+  <div class="container">
+    <h2 class="reveal">Retainers: how to price one that stays profitable</h2>
+    <p>Retainers carry most agencies, and most of the margin problems we see live inside them. The fee is rarely the issue. The scope is.</p>
+    <div class="list-block reveal">
+      <ul class="ruled-list">
+        <li><strong>Write the scope as outputs and hours.</strong> "Four blog posts and one report a month, about 40 hours" gives you something to point to when the work grows.</li>
+        <li><strong>Decide what happens to unused hours.</strong> Most agencies either let them expire at month end or allow a one-month rollover with a cap. Rollovers that never expire become a liability you're carrying for free.</li>
+        <li><strong>Bill on the first of the month, for that month.</strong> A retainer billed in arrears turns your steadiest income into a receivable.</li>
+        <li><strong>Track hours against every retainer, every month.</strong> Without the hours, you can't see which clients are over-serviced until the year-end numbers come in.</li>
+        <li><strong>Price the change order before you need it.</strong> Put the rate for extra work in the agreement, so asking for it isn't a negotiation each time.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section ground-cool">
+  <div class="container">
+    <h2 class="reveal">Scope creep is a pricing problem</h2>
+    <p>Industry surveys put the average agency's project margin around 35% and its net margin around 13% (Promethean Research, 2026). A lot of the gap between those two numbers is work that got done and never got billed.</p>
+    <p>Three habits close it. Track time on every client, even fixed-fee ones, so you know the real cost of each account. Review margin by client every month, not once a year. And treat any client running more than 20% over its scoped hours for two months in a row as a repricing conversation, not a favour.</p>
+    <p>Margin by client is one of the numbers on our <a href="/agency-financial-kpis/">agency financial KPIs</a> list, and the place it shows up first is your <a href="/agency-finance-system/team-cost/">team cost</a>: delivery hours that grow faster than revenue.</p>
+  </div>
+</section>
+
+<section class="section ground-white">
+  <div class="container">
+    <h2 class="reveal">When to raise your prices</h2>
+    <div class="list-block reveal">
+      <ul class="ruled-list">
+        <li><strong>Your delivery margin is under target</strong> and you've already tightened scope. The cost side has nowhere left to go.</li>
+        <li><strong>Your team is fully booked</strong> and you're turning work away or about to hire. A price rise is cheaper than a hire that the margin can't carry. The <a href="/agency-finance-system/hiring-gate/">hiring gate</a> shows when a hire is safe.</li>
+        <li><strong>Salaries went up</strong> and your rates didn't. Every raise you give without a price change comes straight out of margin.</li>
+        <li><strong>You're winning almost every proposal.</strong> A very high close rate usually means the price is below what the work is worth to the client.</li>
+      </ul>
+    </div>
+    <p>Raise prices for new clients first, then move existing clients at renewal with notice. Most agencies lose fewer clients to a well-explained increase than they expect.</p>
+  </div>
+</section>
+
+<section class="section ground-cool">
+  <div class="container">
+    <h2 class="reveal">How we use this with clients</h2>
+    <p>Pricing is where the books and the strategy meet. A <a href="/fractional-cfo-for-agencies/">fractional CFO for agencies</a> can only tell you whether a price works if the books split delivery cost from overhead and track margin by client. That split is part of how we set up every client's books in the first month, so the pricing conversation starts from real numbers.</p>
+  </div>
+</section>
+
+<section id="faq" class="faq section ground-warm">
+  <div class="container">
+    <h2 class="reveal">Questions</h2>
+    <p class="sub reveal">The ones agency owners ask about pricing</p>
+    <div class="faq-list reveal">
+      <details><summary><span>What is the best pricing model for a marketing agency?</span><span class="plus" aria-hidden="true"></span></summary><p>For ongoing work, a retainer with a written scope is usually the best fit, because it gives you steady monthly cash and a clear line for extra work. Project pricing suits work with a clear end, and value-based pricing suits specialists who can prove the result.</p></details>
+      <details><summary><span>How do you price an agency retainer?</span><span class="plus" aria-hidden="true"></span></summary><p>Estimate the monthly hours, multiply by your delivery cost per hour, and divide by one minus your target delivery margin. Then write the scope as outputs and hours, decide what happens to unused hours, and bill at the start of the month.</p></details>
+      <details><summary><span>What margin should an agency price for?</span><span class="plus" aria-hidden="true"></span></summary><p>A common industry target is a delivery margin of 50% or more of agency gross income. That leaves room for overhead and an operating profit of 15% to 20% at $600K to $1.2M in revenue, on our benchmarks.</p></details>
+      <details><summary><span>Should agencies charge hourly?</span><span class="plus" aria-hidden="true"></span></summary><p>Hourly protects your margin but caps your growth, because revenue only rises with hours or the rate. It works well for open-ended or early work. Most agencies move steady clients onto retainers.</p></details>
+      <details><summary><span>How often should an agency raise its prices?</span><span class="plus" aria-hidden="true"></span></summary><p>Review prices at least once a year, and whenever salaries rise, the team is fully booked, or delivery margin slips below target. Apply new prices to new clients first and to existing clients at renewal.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section ground-white">
+  <div class="container">
+    <h2 class="reveal">Sources</h2>
+    <div class="list-block"><ul class="ruled-list">
+      <li>Average net margin (13%) and average project margin (35%) for digital agencies, and the 72% utilization target for production teams: Promethean Research, 2026 State of Digital Services, as summarised at <a href="https://agiled.app/statistics/agency-profitability-statistics">agiled.app</a>.</li>
+      <li>Delivery (gross) margin target of 50% or more: industry research cited at <a href="https://www.vendasta.com/blog/marketing-agency-profit-margins">vendasta.com</a>.</li>
+      <li>Operating profit bands: WGYB benchmark from client work, <a href="/agency-finance-system/profit-benchmarks/">Agency Finance System, Module 1</a>.</li>
+      <li>Salary and overhead load in the worked example: example inputs only.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="next-step" class="final next section ground-cobalt">
+  <div class="container">
+    <h2 class="reveal">Next step</h2>
+    <p class="lede reveal">Find out which clients are carrying your margin</p>
+    <p>Bring last month's P&amp;L. We'll tell you what your pricing is actually producing, client by client, and what we'd change first. If we're not the right people to fix it, we'll say so on the call.</p>
+    <div class="cta-row">
+      <a href="https://calendly.com/team-a9m/30min" target="_blank" rel="noopener" class="btn btn--lg" data-book>Book a call</a>
+    </div>
+    <p class="next-links"><a class="text-link" href="/agency-gross-margin/">Agency gross margin</a> <a class="text-link" href="/pricing/">See our pricing</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <nav class="fres" aria-label="Resources">
+    <p class="fres-t">Resources</p>
+    <ul>
+      <li><a href="/results/">Results</a></li>
+      <li><a href="/state-of-agency-finances-2026/">2026 State of Agency Finances</a></li>
+      <li><a href="/bookkeeper-vs-cpa-vs-fractional-cfo/">Bookkeeper vs CPA vs fractional CFO</a></li>
+      <li><a href="/bookkeeping-for-marketing-agencies/">Bookkeeping for marketing agencies</a></li>
+      <li><a href="/accounting-for-marketing-agencies/">Accounting for marketing agencies</a></li>
+      <li><a href="/fractional-bookkeeper-for-agencies/">Fractional bookkeeper</a></li>
+      <li><a href="/fractional-cfo-for-agencies/">Fractional CFO for agencies</a></li>
+      <li><a href="/agency-financial-dashboard/">Agency financial dashboard</a></li>
+      <li><a href="/agency-financial-kpis/">Agency financial KPIs</a></li>
+      <li><a href="/agency-pricing/">Agency pricing models</a></li>
+      <li><a href="/agency-gross-margin/">Agency gross margin</a></li>
+      <li><a href="/fathom-quickbooks-for-agencies/">Fathom and QuickBooks</a></li>
+      <li><a href="/os-audit/">Agency Financial Audit</a></li>
+      <li><a href="/giveaway/">Bookkeeping giveaway</a></li>
+      <li><a href="/pricing/">Pricing</a></li>
+    </ul>
+  </nav>
+  <nav class="fres" aria-label="Benchmarks">
+    <p class="fres-t">Benchmarks</p>
+    <ul>
+      <li><a href="/agency-finance-system/">Agency Finance System</a></li>
+      <li><a href="/agency-finance-system/profit-benchmarks/">Agency profit margins</a></li>
+      <li><a href="/agency-finance-system/owner-pay/">Agency owner salary</a></li>
+      <li><a href="/agency-finance-system/team-cost/">Team cost benchmarks</a></li>
+      <li><a href="/agency-finance-system/revenue-per-employee/">Revenue per employee</a></li>
+      <li><a href="/agency-finance-system/hiring-gate/">The hiring gate</a></li>
+    </ul>
+  </nav>
+  <div class="bar">
+    <a href="/" class="flogo"><span class="logo-art flogo-img" role="img" aria-label="We Got Your Books"></span></a>
+    <span class="fcopy">© <span data-year>2026</span> We Got Your Books. All rights reserved.</span>
+    <div class="flinks">
+      <a href="https://calendly.com/team-a9m/30min" target="_blank" data-book>Book a call</a>
+      <a href="/agencyos/">Agency Finance System</a>
+    </div>
+    <script>document.querySelectorAll('[data-year]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+  </div>
+</footer>
+
+</body>
+</html>
