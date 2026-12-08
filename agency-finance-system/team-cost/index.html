@@ -35,7 +35,7 @@
 <link rel="stylesheet" href="/ds/tokens.css?v=3af978792a">
 <link rel="stylesheet" href="/ds/components.css?v=e032a02945">
 <link rel="stylesheet" href="/ds/v2.css?v=0bae53d89b">
-<link rel="stylesheet" href="/agency-finance-system/os.css?v=e9618abb04">
+<link rel="stylesheet" href="/agency-finance-system/os.css?v=64ff96417b">
 <script src="/ds/book.js?v=8c6389b87b" defer></script>
 <script src="/ds/v2.js?v=c450318967" defer></script>
 
@@ -196,8 +196,8 @@
 </section>
 <section class="doc-section odd plus" id="benchmarks-in-practice">
   <div class="section-band"><div class="band-inner"><div class="section-header reveal">
-    <div class="stitle"><h2>Team cost in dollars, and payroll by agency type</h2>
-      <span class="tagline">How to measure people cost, what the bands mean in dollars, and where public payroll data sits next to them</span></div>
+    <div class="stitle"><h2>Team cost in dollars</h2>
+      <span class="tagline">How to measure people cost, what the bands mean in dollars, and what one more hire does to the number</span></div>
   </div></div></div>
   <div class="section-body"><div class="band-inner">
 <p>The team cost bands above are a WGYB benchmark from client work. People cost means W-2 payroll plus contractors, as a percentage of revenue, shown excluding and including owner pay. Measure it over the last twelve months: add gross wages, employer payroll taxes, benefits and every contractor payment for delivery or operations, then divide by revenue for the same months.</p>
@@ -216,28 +216,12 @@
   </table>
 </div>
 
-<h3>Payroll as a share of receipts by agency type: public data</h3>
-<p>Census data reports annual payroll and receipts for every establishment in an industry, which gives payroll as a percentage of receipts by agency type. It includes very large firms and excludes contractor spend, so it reads lower than a people-cost figure that counts contractors.</p>
-<div class="table-wrap">
-  <table>
-    <thead><tr><th>Agency type (NAICS)</th><th>Annual payroll ÷ receipts</th></tr></thead>
-    <tbody>
-      <tr><td>Advertising agencies (541810)</td><td>[placeholder: Census SUSB 2022, NAICS 541810, annual payroll and receipts, https://www.census.gov/programs-surveys/susb/data/tables.html]</td></tr>
-      <tr><td>Public relations agencies (541820)</td><td>[placeholder: Census SUSB 2022, NAICS 541820, annual payroll and receipts, https://www.census.gov/programs-surveys/susb/data/tables.html]</td></tr>
-      <tr><td>Media buying agencies (541830)</td><td>[placeholder: Census SUSB 2022, NAICS 541830, annual payroll and receipts, https://www.census.gov/programs-surveys/susb/data/tables.html]</td></tr>
-      <tr><td>Graphic design services (541430)</td><td>[placeholder: Census SUSB 2022, NAICS 541430, annual payroll and receipts, https://www.census.gov/programs-surveys/susb/data/tables.html]</td></tr>
-      <tr><td>Marketing consulting services (541613)</td><td>[placeholder: Census SUSB 2022, NAICS 541613, annual payroll and receipts, https://www.census.gov/programs-surveys/susb/data/tables.html]</td></tr>
-      <tr><td>Other services related to advertising (541890)</td><td>[placeholder: Census SUSB 2022, NAICS 541890, annual payroll and receipts, https://www.census.gov/programs-surveys/susb/data/tables.html]</td></tr>
-    </tbody>
-  </table>
-</div>
-
 <h3>Worked example: one more hire at $1M</h3>
 <p>Take the $1M agency and assume people cost sits at the middle of its band, 30% excluding owner pay, which is $1,000,000 × 30% = $300,000. A U.S. delivery role costs $50K to $85K a year on the Hiring Optimization module's ranges.</p>
-<ul class="calc">
-  <li>After a $50,000 hire: $300,000 + $50,000 = $350,000, or 35% of revenue, the top of the band</li>
-  <li>After an $85,000 hire: $300,000 + $85,000 = $385,000, or 38.5% of revenue, above the band and close to the 40% freeze line</li>
-</ul>
+<div class="ledger">
+  <div class="lg-row"><span class="lg-k">After a $50,000 hire</span><span class="lg-w">$300,000 + $50,000 = $350,000</span><span class="lg-v">35%</span><span class="lg-n">Share of revenue: the top of the band.</span></div>
+  <div class="lg-row lg-total"><span class="lg-k">After an $85,000 hire</span><span class="lg-w">$300,000 + $85,000 = $385,000</span><span class="lg-v">38.5%</span><span class="lg-n">Above the band and close to the 40% freeze line.</span></div>
+</div>
 <p>Unless revenue grows with the hire, the same person can keep the agency in range or push it out. That is why the <a href="/agency-finance-system/hiring-gate/">hiring gate</a> ties every hire to booked revenue or a removed bottleneck.</p>
 
 <h3>Questions</h3>
@@ -261,7 +245,6 @@
 <h3>Sources</h3>
 <ul class="sources">
   <li>WGYB benchmark from client work: the Agency Finance System, Module 3 (people cost bands and decision rules), Module 5 (the $1M example agency) and Module 6 (U.S. pay ranges).</li>
-  <li>Public data, pending: US Census Bureau, Statistics of U.S. Businesses (SUSB), 2022, by NAICS code. Figures not yet filled in; see the placeholders above.</li>
 </ul>
 <p>Team cost is one of the numbers on the <a href="/agency-financial-dashboard/">agency KPI dashboard</a> we build, updated with every close. It pairs with <a href="/agency-finance-system/revenue-per-employee/">revenue per employee</a>, which measures the same team from the revenue side.</p>
   </div></div>

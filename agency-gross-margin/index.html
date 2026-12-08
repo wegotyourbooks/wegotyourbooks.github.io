@@ -37,7 +37,7 @@
 <link rel="stylesheet" href="/ds/v2.css?v=0bae53d89b">
 <link rel="stylesheet" href="/ds/chrome.css?v=8877c543b5">
 <link rel="stylesheet" href="/ds/v3.css?v=160a948618">
-<link rel="stylesheet" href="/ds/pages-v3.css?v=7dff4f00eb">
+<link rel="stylesheet" href="/ds/pages-v3.css?v=d1c993a3fa">
 <script src="/ds/book.js?v=8c6389b87b" defer></script>
 <script src="/ds/v2.js?v=c450318967" defer></script>
 
@@ -209,22 +209,24 @@
   <div class="container">
     <h2 class="reveal">What counts as delivery cost</h2>
     <p>Delivery cost is everything you spend to produce the client work, and nothing you'd spend anyway. Getting this split right in the chart of accounts is most of the job.</p>
-    <div class="list-block reveal">
-      <p class="list-t">Delivery cost (above the gross margin line)</p>
-      <ul class="ruled-list">
-        <li>Salaries, payroll taxes and benefits for the people who do client work, in proportion to their time on it</li>
-        <li>Contractors and freelancers working on client projects</li>
-        <li>Software bought for a specific client or project</li>
-        <li>Production costs you don't bill straight through to the client</li>
-      </ul>
-    </div>
-    <div class="list-block reveal">
-      <p class="list-t">Overhead (below the line)</p>
-      <ul class="ruled-list">
-        <li>Admin, finance and sales staff, and the non-client share of everyone else's time</li>
-        <li>Rent, general software, insurance and professional fees</li>
-        <li>Marketing for the agency itself</li>
-      </ul>
+    <div class="fit-cols">
+      <div class="reveal">
+        <h3>Delivery cost: above the gross margin line</h3>
+        <ul>
+          <li><svg class="tick tick--cobalt" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Salaries, payroll taxes and benefits for the people who do client work, in proportion to their time on it</span></li>
+          <li><svg class="tick tick--cobalt" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Contractors and freelancers working on client projects</span></li>
+          <li><svg class="tick tick--cobalt" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Software bought for a specific client or project</span></li>
+          <li><svg class="tick tick--cobalt" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Production costs you don't bill straight through to the client</span></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3>Overhead: below the line</h3>
+        <ul>
+          <li><svg class="tick tick--cobalt" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Admin, finance and sales staff, and the non-client share of everyone else's time</span></li>
+          <li><svg class="tick tick--cobalt" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Rent, general software, insurance and professional fees</span></li>
+          <li><svg class="tick tick--cobalt" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Marketing for the agency itself</span></li>
+        </ul>
+      </div>
     </div>
     <p>If every salary sits in one payroll account, your books can't produce a gross margin at all. That's the first thing we change when we take over an agency's books. <a href="/accounting-for-marketing-agencies/">Accounting for marketing agencies</a> covers the setup.</p>
   </div>
@@ -235,13 +237,13 @@
     <h2 class="reveal">Why pass-through costs distort the number</h2>
     <p>An agency that buys $40,000 of media for a client and bills it on with a fee looks like a much bigger business than it is. If that $40,000 sits in revenue, gross margin looks terrible. If it's left out of both revenue and cost, the margin is accurate.</p>
     <p>That's why gross margin should be measured on <strong>agency gross income</strong>: revenue minus pass-through costs such as media spend, printing and third-party production billed at cost. It's the money the agency actually keeps to run on.</p>
-    <div class="list-block reveal"><ul class="ruled-list">
-      <li>Total billings: $140,000, including $40,000 of media billed at cost</li>
-      <li>Agency gross income: $140,000 − $40,000 = $100,000</li>
-      <li>Delivery cost: $48,000</li>
-      <li>Gross margin on total billings: ($140,000 − $40,000 − $48,000) ÷ $140,000 = 37%</li>
-      <li>Gross margin on agency gross income: ($100,000 − $48,000) ÷ $100,000 = 52%</li>
-    </ul></div>
+    <div class="ledger reveal">
+  <div class="lg-row"><span class="lg-k">Total billings</span><span class="lg-w">Including $40,000 of media billed at cost</span><span class="lg-v">$140,000</span></div>
+  <div class="lg-row"><span class="lg-k">Agency gross income</span><span class="lg-w">$140,000 − $40,000</span><span class="lg-v">$100,000</span></div>
+  <div class="lg-row"><span class="lg-k">Delivery cost</span><span class="lg-w">Team, contractors and tools on the work</span><span class="lg-v">$48,000</span></div>
+  <div class="lg-row"><span class="lg-k">Gross margin on total billings</span><span class="lg-w">($140,000 − $40,000 − $48,000) ÷ $140,000</span><span class="lg-v">37%</span></div>
+  <div class="lg-row lg-total"><span class="lg-k">Gross margin on agency gross income</span><span class="lg-w">($100,000 − $48,000) ÷ $100,000</span><span class="lg-v">52%</span></div>
+</div>
     <p>Same agency, same month, a fifteen-point difference. The figures above are an illustration of the arithmetic, not a client's numbers.</p>
   </div>
 </section>

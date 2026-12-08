@@ -35,7 +35,7 @@
 <link rel="stylesheet" href="/ds/tokens.css?v=3af978792a">
 <link rel="stylesheet" href="/ds/components.css?v=e032a02945">
 <link rel="stylesheet" href="/ds/v2.css?v=0bae53d89b">
-<link rel="stylesheet" href="/agency-finance-system/os.css?v=e9618abb04">
+<link rel="stylesheet" href="/agency-finance-system/os.css?v=64ff96417b">
 <script src="/ds/book.js?v=8c6389b87b" defer></script>
 <script src="/ds/v2.js?v=c450318967" defer></script>
 
@@ -243,23 +243,23 @@
 <p>Public wage data covers every employer in the industry, including very large firms and big-city markets, so medians can sit above what a $1M agency pays. Read it as a market check, not a target.</p>
 <div class="table-wrap">
   <table>
-    <thead><tr><th>Hiring step and role</th><th>WGYB U.S. range</th><th>Public median wage, closest occupation</th></tr></thead>
+    <thead><tr><th>Hiring step and role</th><th>WGYB U.S. range</th><th>Median wage at agencies, closest occupation (BLS, May 2023)</th></tr></thead>
     <tbody>
-      <tr><td>Step 1: Admin support</td><td>$18K to $30K a year (part-time)</td><td>[placeholder: BLS OEWS, latest May release, NAICS 541800, SOC 43-6014 secretaries and administrative assistants, median annual wage, https://www.bls.gov/oes/current/naics4_541800.htm]</td></tr>
-      <tr><td>Step 2: Delivery role</td><td>$50K to $85K a year</td><td>[placeholder: BLS OEWS, latest May release, NAICS 541800, SOC 27-1024 graphic designers, median annual wage, https://www.bls.gov/oes/current/naics4_541800.htm]</td></tr>
-      <tr><td>Step 3: Project manager</td><td>$60K to $90K a year</td><td>[placeholder: BLS OEWS, latest May release, NAICS 541800, SOC 13-1082 project management specialists, median annual wage, https://www.bls.gov/oes/current/naics4_541800.htm]</td></tr>
-      <tr><td>Step 4: Sales</td><td>$50K to $70K base, $90K to $130K on-target earnings</td><td>[placeholder: BLS OEWS, latest May release, NAICS 541800, SOC 41-3011 advertising sales agents, median annual wage, https://www.bls.gov/oes/current/naics4_541800.htm]</td></tr>
+      <tr><td>Step 1: Admin support</td><td>$18K to $30K a year (part-time)</td><td>$22.52 an hour, about $46,800 a year (admin assistants)</td></tr>
+      <tr><td>Step 2: Delivery role</td><td>$50K to $85K a year</td><td>$27.39 an hour, about $57,000 a year (graphic designers)</td></tr>
+      <tr><td>Step 3: Project manager</td><td>$60K to $90K a year</td><td>$36.54 an hour, about $76,000 a year (project management specialists)</td></tr>
+      <tr><td>Step 4: Sales</td><td>$50K to $70K base, $90K to $130K on-target earnings</td><td>$33.65 an hour, about $70,000 a year (advertising sales agents)</td></tr>
     </tbody>
   </table>
 </div>
 
 <h3>Worked example: a delivery hire at the $1.2M agency</h3>
 <p>The Revenue Per Employee module's agency runs $1,200,000 on 7 FTE. A step 2 delivery hire in the U.S. costs $50K to $85K on the range above.</p>
-<ul class="calc">
-  <li>Revenue per employee today: $1,200,000 ÷ 7 = $171,429</li>
-  <li>After a full-time delivery hire, revenue unchanged: $1,200,000 ÷ 8 = $150,000, the bottom of the target range</li>
-  <li>Revenue needed to hold today's level with 8 FTE: $171,429 × 8 = $1,371,432, about $171,000 more a year</li>
-</ul>
+<div class="ledger">
+  <div class="lg-row"><span class="lg-k">Revenue per employee today</span><span class="lg-w">$1,200,000 ÷ 7</span><span class="lg-v">$171,429</span></div>
+  <div class="lg-row"><span class="lg-k">After a full-time delivery hire</span><span class="lg-w">$1,200,000 ÷ 8, revenue unchanged</span><span class="lg-v">$150,000</span><span class="lg-n">The bottom of the target range.</span></div>
+  <div class="lg-row lg-total"><span class="lg-k">Revenue to hold today's level with 8 FTE</span><span class="lg-w">$171,429 × 8 = $1,371,432</span><span class="lg-v">+$171,000</span><span class="lg-n">About $171,000 more a year.</span></div>
+</div>
 <p>A part-time or 1099 delivery role at 0.5 FTE moves the number less: $1,200,000 ÷ 7.5 = $160,000. That is why the module suggests 1099 for variable delivery work and W-2 once the work is stable and recurring.</p>
 
 <h3>Questions</h3>
@@ -283,7 +283,7 @@
 <h3>Sources</h3>
 <ul class="sources">
   <li>WGYB benchmark from client work: the Agency Finance System, Module 6 (hiring order, pay ranges, W-2 and offshore rules) and Module 4 (the $1.2M example agency).</li>
-  <li>Public data, pending: US Bureau of Labor Statistics, Occupational Employment and Wage Statistics (OEWS), industry NAICS 541800. Figures not yet filled in; see the placeholders above.</li>
+  <li>US Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2023, industry NAICS 541800 (advertising, public relations and related services), median hourly wage by occupation: <a href="https://www.bls.gov/oes/2023/May/naics4_541800.htm">bls.gov/oes/2023/May/naics4_541800.htm</a>. Annual figures are the hourly median × 2,080 hours, rounded.</li>
 </ul>
 <p>Hiring is one of the calls a <a href="/fractional-cfo-for-agencies/">fractional CFO for marketing agencies</a> models before the job is posted. Clear the <a href="/agency-finance-system/hiring-gate/">hiring gate</a> first, then check the hire against <a href="/agency-finance-system/team-cost/">team cost</a>.</p>
   </div></div>
